@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block title %}Home{% endblock title %}
+
+
+
+{% block page_title %}
+    <h1 class="text-red-500 text-2xl font-bold">Hello!</h1>
+{% endblock %}
+
+{% block main %}
+    <p>Hello!</p>
+<section class="container mx-auto border grow h-full shadow-md p-4 rounded space-y-2">
+    <h2 class="bg-zinc-500 text-zinc-100 p-4 mb-4 -mx-4 -mt-4 rounded-t">Home Page</h2>
+    <p>MAIN CONTENT</p>
+
+    <ul class="list-disc list-inside">
+        <li>List Item</li>
+        <li>List Item</li>
+        <li>List Item</li>
+        <li>List Item</li>
+        <li>List Item</li>
+    </ul>
+
+</section>
+{% endblock %}

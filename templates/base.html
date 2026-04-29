@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>{% block title %} DEFAULT TITLE {% endblock %}</title>
+
+    <!-- Add Styles -->
+    <link rel="stylesheet"
+          href="{{ url_for('static', path='css/site.css') }}">
+</head>
+<body>
+<div class="flex flex-col w-full min-h-screen bg-zinc-800">
+    {% include "components/header.html" %}
+    <main class="bg-white container grow h-full mx-auto p-8 flex flex-col">
+        {% block page_title %}{% endblock %}
+        {% block main %}
+        ...
+        {% endblock %}
+    </main>
+    {% include "components/footer.html" %}
+</div>
+</body>
+</html>
